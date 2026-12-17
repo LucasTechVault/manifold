@@ -1,0 +1,3 @@
+# Manifold Gateway Configuration Example
+# Component configuration sections (ingress, middleware, router, resilience,
+# adapters, and control_plane) are introduced incrementally in subsequent specs.
